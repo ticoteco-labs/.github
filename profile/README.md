@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ticoteco-labs/.github/main/profile/logo.png" alt="Emblema da Ticoteco Labs com os dois mascotes" width="280" />
+<img src="https://raw.githubusercontent.com/ticoteco-labs/.github/main/profile/logo.png" alt="Emblema da Tico e Teco Labs com os dois mascotes" width="280" />
 
-# Ticoteco Labs
+# Tico e Teco Labs
 
 **Suas ideias, nosso próximo projeto.**
 
@@ -12,7 +12,7 @@ Desenvolvimento de aplicativos, sistemas e integrações sob medida.
 
 ---
 
-A **Ticoteco Labs** é uma iniciativa de **Álvaro Ribeiro** e **Matheus Fonseca** para desenvolver software para pessoas e empresas. Trabalhamos em parceria com nossos clientes para entender suas necessidades e construir soluções que façam sentido para quem vai usá-las.
+A **Tico e Teco Labs** é uma iniciativa de **Álvaro Ribeiro** e **Matheus Fonseca** para desenvolver software para pessoas e empresas. Trabalhamos em parceria com nossos clientes para entender suas necessidades e construir soluções que façam sentido para quem vai usá-las.
 
 Esta organização é a casa dos nossos projetos: aqui reunimos o código, a documentação e a evolução de cada aplicação.
 
@@ -27,6 +27,12 @@ Esta organização é a casa dos nossos projetos: aqui reunimos o código, a doc
 ## Da ideia ao código
 
 Buscamos entender o problema antes de definir a solução. A partir disso, organizamos o escopo e desenvolvemos as funcionalidades em etapas, com comunicação próxima e espaço para ajustes ao longo do projeto.
+
+Nosso combinado:
+
+- **Rápido:** entregas pequenas e frequentes, para você ver funcionando cedo.
+- **Comprometido:** o que foi combinado é tratado como compromisso, com prazo e transparência.
+- **Leve:** sem juridiquês nem tecniquês. A conversa é direta, com bom humor.
 
 ## Projetos e repositórios
 
